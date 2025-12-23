@@ -1,0 +1,15 @@
+[project]
+name = "startup"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.14.1",
+    "flask>=3.1.2",
+    "google-api-python-client>=2.150.0",
+    "google-auth>=2.35.0",
+    "google-auth-oauthlib>=1.2.0",
+    "python-dotenv>=1.2.1",
+    "workos>=5.37.0",
+]
